@@ -19,21 +19,21 @@ jobs:
     timeout-minutes: 10
 
     steps:
-      - name: Checkout repository
-        uses: actions/checkout@v4
-
-      - name: Prepare output directory
-        run: mkdir -p dist
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
 
       - name: Generate Space Shooter animation
-        uses: czl9707/gh-space-shooter@v2
-        with:
-          github-token: ${{ secrets.GITHUB_TOKEN }}
-          username: ${{ github.repository_owner }}
-          output-path: dist/space-shooter.gif
-          strategy: random
-          fps: 40
-          no-commit: true
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: |
+          mkdir -p dist
+          pip install --no-cache-dir gh-space-shooter
+          gh-space-shooter "${{ github.repository_owner }}" \
+            --output dist/space-shooter.gif \
+            --strategy random \
+            --fps 40
 
       - name: Deploy to output branch
         uses: peaceiris/actions-gh-pages@v4
