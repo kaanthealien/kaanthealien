@@ -70,12 +70,8 @@ I design and automate cloud platforms that help engineering teams ship reliably 
 
 ---
 
-### 📈 Contribution Activity
+### 👾 Contribution Activity
 
 <div align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/kaanthealien/kaanthealien/output/github-snake-dark.svg" />
-    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/kaanthealien/kaanthealien/output/github-snake.svg" />
-    <img alt="GitHub contribution snake" src="https://raw.githubusercontent.com/kaanthealien/kaanthealien/output/github-snake-dark.svg" />
-  </picture>
+  <img src="https://raw.githubusercontent.com/kaanthealien/kaanthealien/output/space-shooter.gif" alt="GitHub contribution space shooter" />
 </div>

@@ -2,13 +2,6 @@ name: Render VHS Terminal GIF
 
 on:
   workflow_dispatch:
-  push:
-    branches:
-      - main
-    paths:
-      - "assets/*.tape"
-      - "assets/*.sh"
-      - ".github/workflows/vhs.yml"
 
 jobs:
   render:
