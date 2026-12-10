@@ -36,6 +36,28 @@ I design and automate cloud platforms that help engineering teams ship reliably 
 
 ---
 
+### 🚀 Featured Project
+
+#### [**OptimizeMyCosts**](https://github.com/kaanthealien/optimizemycosts) — Offline, Local-First AWS Cost Estimation for Terraform & Terragrunt
+
+<p>
+  <a href="https://github.com/kaanthealien/optimizemycosts/releases/latest" target="_blank" rel="noreferrer">
+    <img src="https://img.shields.io/github/v/release/kaanthealien/optimizemycosts?style=for-the-badge&color=00C853&labelColor=1E1E2E" alt="Latest Release" />
+  </a>
+  <a href="https://github.com/marketplace/actions/optimizemycosts-aws-terraform-cost-review" target="_blank" rel="noreferrer">
+    <img src="https://img.shields.io/badge/GitHub%20Marketplace-Action-1E1E2E?style=for-the-badge&logo=githubactions&logoColor=2088FF" alt="GitHub Marketplace" />
+  </a>
+  <a href="https://github.com/kaanthealien/optimizemycosts/stargazers" target="_blank" rel="noreferrer">
+    <img src="https://img.shields.io/github/stars/kaanthealien/optimizemycosts?style=for-the-badge&color=FF9900&labelColor=1E1E2E" alt="GitHub Stars" />
+  </a>
+</p>
+
+- **Zero-Trust & Offline:** Estimates monthly AWS costs locally from Terraform/Terragrunt plans or HCL — no AWS credentials or external API keys required.
+- **Evidence-Backed Pricing:** Transparent cost breakdowns and assumptions instead of silent `$0` totals.
+- **CI/CD Ready:** Drop-in GitHub Action with sticky PR cost diffs, plus a standalone CLI and Docker image.
+
+---
+
 ### 🛠️ Tech Stack
 
 <div align="center">
