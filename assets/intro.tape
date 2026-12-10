@@ -5,16 +5,18 @@
 Output assets/intro.gif
 
 Set Shell "bash"
-Set FontSize 15
+Set FontFamily "Andale Mono"
+Set FontSize 16
+Set LineHeight 1.15
 Set Width 920
-Set Height 460
+Set Height 520
 Set Padding 24
 Set Margin 12
-Set MarginFill "#0d1117"
+Set MarginFill "#000000"
 Set WindowBar Colorful
 Set WindowBarSize 36
 Set BorderRadius 12
-Set Theme "Catppuccin Mocha"
+Set Theme { "name": "Matrix", "black": "#000000", "red": "#00ff41", "green": "#00ff41", "yellow": "#008f11", "blue": "#00ff41", "magenta": "#00c853", "cyan": "#39ff14", "white": "#c8ffd4", "brightBlack": "#003b00", "brightRed": "#39ff14", "brightGreen": "#39ff14", "brightYellow": "#00ff41", "brightBlue": "#39ff14", "brightMagenta": "#00ff41", "brightCyan": "#69ff94", "brightWhite": "#e0ffe6", "background": "#050905", "foreground": "#00ff41", "selectionBackground": "#003b00", "cursor": "#00ff41" }
 Set TypingSpeed 45ms
 Set Framerate 30
 
