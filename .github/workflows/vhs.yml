@@ -1,0 +1,32 @@
+name: Render VHS Terminal GIF
+
+on:
+  workflow_dispatch:
+  push:
+    branches:
+      - main
+    paths:
+      - "assets/*.tape"
+      - "assets/*.sh"
+      - ".github/workflows/vhs.yml"
+
+jobs:
+  render:
+    runs-on: ubuntu-latest
+    permissions:
+      contents: write
+
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Render VHS tape
+        uses: charmbracelet/vhs-action@v3
+        with:
+          path: "assets/intro.tape"
+
+      - name: Commit updated GIF
+        uses: stefanzweifel/git-auto-commit-action@v5
+        with:
+          commit_message: "chore: render VHS terminal intro GIF [skip ci]"
+          file_pattern: "assets/*.gif"

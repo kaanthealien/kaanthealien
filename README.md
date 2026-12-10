@@ -1,29 +1,81 @@
-![MasterHead](https://omdia.tech.informa.com/-/media/tech/omdia/omdia-website-enhancement-oct-2023/cloud-and-data-center-coverage-2.jpg?rev=d6aca3a9b19b4a6782747ebd396afce3)
-<h1 align="center">Hi 👋</h1>
-<h3 align="center">👨‍💻 I’m Kaan, a Cloud Platform Engineer focused on cloud architecture, DevOps practices, and infrastructure automation. I’m actively building scalable, secure, and resilient systems that empower development teams to deliver high-quality software efficiently. My journey spans cloud platforms (AWS), CI/CD pipelines, Infrastructure as Code, and container orchestration.</h3>
+<div align="center">
 
-   <br>🔭 I’m currently working on:
--    📚 Cloud Platform Engineering: Designing and optimizing cloud infrastructure workflows, automation, and platform reliability.
--   ⚙️ Cloud Architecture: Deep diving into cloud services (AWS) to architect scalable, resilient, and secure environments.
--   🚀 CI/CD & Automation: Building robust, automated deployment pipelines using GitHub Actions and Jenkins.
--   🐳 Containerization & Orchestration: Managing containerized workloads with Docker and Kubernetes for scalable microservices deployments.
--   📂 Infrastructure as Code (IaC): Automating infrastructure provisioning using tools like Terraform and CloudFormation to ensure deployment consistency.
--   🛠️ Platform & Local Workflows: Integrating local AI/RAG solutions and refining CLI/Linux-based development toolchains for internal efficiency.
+<h1>Hi, I'm Kaan 👋</h1>
 
-<h3 align="left">Connect with me:</h3>
-<p align="left">
-<a href="https://www.linkedin.com/in/kaanilgin/" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/linked-in-alt.svg" alt="kaan ılgın" height="30" width="40" /></a>
-   
-</p>
-<h3 align="left">Languages and Tools:</h3>
-<p align="left"> 
-<a href="https://www.docker.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/docker/docker-original-wordmark.svg" alt="docker" width="40" height="40"/> </a> 
-<a href="https://git-scm.com/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/git-scm/git-scm-icon.svg" alt="git" width="40" height="40"/> </a> 
-<a href="https://www.jenkins.io" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/jenkins/jenkins-icon.svg" alt="jenkins" width="40" height="40"/> </a> 
-<a href="https://kubernetes.io" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/kubernetes/kubernetes-icon.svg" alt="kubernetes" width="40" height="40"/> </a> <a href="https://www.linux.org/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/linux/linux-original.svg" alt="linux" width="40" height="40"/> </a> 
-<a href="https://www.python.org" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg" alt="python" width="40" height="40"/> </a> 
+<p>
+  <strong>Cloud &amp; Platform Engineer</strong> · Building scalable, resilient, and automated cloud infrastructure.
 </p>
 
+<p>
+  <a href="https://www.linkedin.com/in/kaanilgin/" target="_blank" rel="noreferrer">
+    <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
+  </a>
+  <a href="https://github.com/kaanthealien" target="_blank" rel="noreferrer">
+    <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />
+  </a>
+</p>
 
+<br />
 
-![snake gif](https://github.com/kaanthealien/kaanthealien/blob/output/github-snake-dark.svg)
+<img src="./assets/intro.gif" alt="Kaan — Cloud & Platform Engineer Terminal" width="820" />
+
+</div>
+
+---
+
+### 🧭 What I Focus On
+
+I design and automate cloud platforms that help engineering teams ship reliably at scale — spanning AWS architecture, Infrastructure as Code, Kubernetes, and developer workflows.
+
+| Domain | Focus |
+| :--- | :--- |
+| **☁️ Cloud Architecture** | Designing secure, resilient, and cost-aware **AWS** environments built for scale. |
+| **🏗️ Infrastructure as Code** | Standardizing multi-environment provisioning and drift-free workflows with **Terraform**, **Terragrunt**, and CloudFormation. |
+| **🐳 Containers & Orchestration** | Running production-grade containerized workloads with **Docker** and **Kubernetes**. |
+| **⚙️ CI/CD & Platform Tooling** | Automating delivery pipelines (**GitHub Actions**, **Jenkins**), Linux/CLI developer toolchains, and local AI/RAG workflows. |
+
+---
+
+### 🛠️ Tech Stack
+
+<div align="center">
+
+**Cloud & Infrastructure as Code**
+
+<p>
+  <img src="https://img.shields.io/badge/AWS-1E1E2E?style=for-the-badge&logo=amazonwebservices&logoColor=FF9900" alt="AWS" />
+  <img src="https://img.shields.io/badge/Terraform-1E1E2E?style=for-the-badge&logo=terraform&logoColor=844FBA" alt="Terraform" />
+  <img src="https://img.shields.io/badge/Terragrunt-1E1E2E?style=for-the-badge&logo=terraform&logoColor=5C4EE5" alt="Terragrunt" />
+</p>
+
+**Containers, Orchestration & CI/CD**
+
+<p>
+  <img src="https://img.shields.io/badge/Docker-1E1E2E?style=for-the-badge&logo=docker&logoColor=2496ED" alt="Docker" />
+  <img src="https://img.shields.io/badge/Kubernetes-1E1E2E?style=for-the-badge&logo=kubernetes&logoColor=326CE5" alt="Kubernetes" />
+  <img src="https://img.shields.io/badge/CI%2FCD-1E1E2E?style=for-the-badge&logo=githubactions&logoColor=A6E3A1" alt="CI/CD" />
+  <img src="https://img.shields.io/badge/GitHub%20Actions-1E1E2E?style=for-the-badge&logo=githubactions&logoColor=2088FF" alt="GitHub Actions" />
+  <img src="https://img.shields.io/badge/Jenkins-1E1E2E?style=for-the-badge&logo=jenkins&logoColor=D24939" alt="Jenkins" />
+</p>
+
+**Languages & Core Tools**
+
+<p>
+  <img src="https://img.shields.io/badge/Python-1E1E2E?style=for-the-badge&logo=python&logoColor=3776AB" alt="Python" />
+  <img src="https://img.shields.io/badge/Git-1E1E2E?style=for-the-badge&logo=git&logoColor=F05032" alt="Git" />
+  <img src="https://img.shields.io/badge/Linux-1E1E2E?style=for-the-badge&logo=linux&logoColor=FCC624" alt="Linux" />
+</p>
+
+</div>
+
+---
+
+### 📈 Contribution Activity
+
+<div align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/kaanthealien/kaanthealien/output/github-snake-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/kaanthealien/kaanthealien/output/github-snake.svg" />
+    <img alt="GitHub contribution snake" src="https://raw.githubusercontent.com/kaanthealien/kaanthealien/output/github-snake-dark.svg" />
+  </picture>
+</div>
